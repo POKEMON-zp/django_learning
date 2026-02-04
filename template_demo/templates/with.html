@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>with标签</title>
+</head>
+<body>
+{% with book=books.1 %}
+    <p>{{ book.name }}//{{ book.主角 }}</p>
+{% endwith %}
+</body>
+</html>
